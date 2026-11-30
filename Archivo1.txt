@@ -16,4 +16,7 @@ Y lo toco desde master y desde RAMAX
 
 Y ahora lo que hago es evolucionar la rama en local
 
+Ahora sí, que lo hago en una rama
+Y tendré que Stageara
+
 
