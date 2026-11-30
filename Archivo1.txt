@@ -14,4 +14,6 @@ Toco este archivo en RAMA1
 
 Y lo toco desde master y desde RAMAX
 
+Y ahora lo que hago es evolucionar la rama en local
+
 
