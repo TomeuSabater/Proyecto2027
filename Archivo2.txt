@@ -10,3 +10,5 @@ Y cambio Ramadeprueba
 Cambio desde master sobre este archivo 2
 
 Esto es una modificación en el archivo 2 desde VSCode
+
+Y este fichero añado el código para que la funcionalidad sea correctaw
