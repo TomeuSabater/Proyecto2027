@@ -7,7 +7,7 @@ Y aquí hago la segunda modificación
 
 Y cambio Ramadeprueba
 
-Cambio desde master sobre este archivo 2
+(y aquí había una línea diferente)
 
 Esto es una modificación en el archivo 2 desde VSCode
 
